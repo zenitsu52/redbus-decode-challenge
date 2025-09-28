@@ -277,8 +277,8 @@ Contributions are welcome! Areas for improvement:
 
 ## 👨‍💻 Author
 
-**Shivam Gupta**
-- LinkedIn: [Shivam Gupta](https://www.linkedin.com/in/shivam-gupta9370/)
+**Sahil Vikas Gawade**
+- LinkedIn: https://www.linkedin.com/in/sahilgawade07/
 
 ## 🙏 Acknowledgments
 - **Redbus** for providing the real-world dataset
